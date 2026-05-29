@@ -17,7 +17,9 @@ gcc apt.c -o apt.exe -static -ladvapi32 -lshell32 -luser32
 
 ## Install
 
-1. Copy `apt.exe` to a directory in your PATH, for example:
+1.Download the `apt.exe` from the [Release Page](https://github.com/Tough-Cell/apt-for-windows/releases/tag/apt) or build it from source code.
+
+2. Copy `apt.exe` to a directory in your PATH, for example:
 
 ```bat
 move apt.exe C:\\Windows\\System32
