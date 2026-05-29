@@ -46,4 +46,8 @@ apt update
 
 * This tool is a **frontend wrapper**, not a real package manager.
 * Scoop must be installed and available in PATH.
-
+* If you see 'apt: error: you must be root to perform this command.', than you need to **run apt with admin**, you can use gsudo to do that:
+```bat
+scoop install gsudo
+sudo apt ...
+```
